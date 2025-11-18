@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学習進捗トラッカー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 2025年学習進捗</h1>
+            <p class="subtitle">ソフトウェアエンジニア転職への道</p>
+        </header>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalDays">0</div>
+                <div class="stat-label">学習日数</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalHours">0</div>
+                <div class="stat-label">総学習時間</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="completedTasks">0</div>
+                <div class="stat-label">完了タスク</div>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <h2>スキル進捗</h2>
+            <div class="skill-progress">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Java</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percent">60%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">SQL / Database</span>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Spring Boot</span>
+                        <span class="skill-percent">40%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 40%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">AWS</span>
+                        <span class="skill-percent">30%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 30%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="projects-section">
+            <h2>完成プロジェクト</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">✅</div>
+                    <h3>TodoList Desktop App</h3>
+                    <p>Java + SQLite + Swing</p>
+                    <span class="project-status completed">完成</span>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">🚧</div>
+                    <h3>Web TodoList</h3>
+                    <p>React + Spring Boot</p>
+                    <span class="project-status in-progress">進行中</span>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">📝</div>
+                    <h3>ポートフォリオサイト</h3>
+                    <p>HTML + CSS + JS</p>
+                    <span class="project-status planned">計画中</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-section">
+            <h2>今月の目標</h2>
+            <div class="timeline">
+                <div class="timeline-item completed">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>Java基礎完成</h4>
+                        <p>OOP、例外処理、コレクション</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item completed">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>データベース統合</h4>
+                        <p>JDBC、SQLite、CRUD操作</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item active">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>Web開発スタート</h4>
+                        <p>HTML/CSS/JavaScript基礎</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>Spring Boot学習</h4>
+                        <p>REST API、MVC パターン</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
